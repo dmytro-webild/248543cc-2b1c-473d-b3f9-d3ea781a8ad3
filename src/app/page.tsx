@@ -67,7 +67,6 @@ export default function LandingPage() {
             { text: "Create Resume", href: "#how-it-works" },
             { text: "Watch Demo", href: "#demo" }
           ]}
-          mediaAnimation="reveal-blur"
         />
       </div>
 
@@ -103,7 +102,6 @@ export default function LandingPage() {
           ]}
           imageSrc="http://img.b2bpic.net/free-photo/photovoltaics-factory-programmer-coding-app-pc_482257-123383.jpg"
           imageAlt="Interactive AI resume builder dashboard with animated charts and floating UI panels."
-          mediaAnimation="reveal-blur"
           textboxLayout="default"
           useInvertedBackground={false}
           imagePosition="left"
@@ -141,7 +139,6 @@ export default function LandingPage() {
           ]}
           imageSrc="http://img.b2bpic.net/free-photo/technology-hologram-illustrated_23-2151877744.jpg"
           imageAlt="Cartoon AI character explaining step 1: Enter Details."
-          mediaAnimation="reveal-blur"
           textboxLayout="default"
           useInvertedBackground={false}
         />
